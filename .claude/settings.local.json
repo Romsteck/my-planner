@@ -54,7 +54,16 @@
       "Bash(git branch:*)",
       "Bash(git remote add:*)",
       "Bash(git config:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(export ANDROID_HOME=/opt/android-sdk:*)",
+      "Bash(export ANDROID_SDK_ROOT:*)",
+      "Bash(yes:*)",
+      "Bash(/opt/android-sdk/cmdline-tools/latest/bin/sdkmanager:*)",
+      "Bash(git push:*)",
+      "Bash(gh auth:*)",
+      "Bash(tee:*)",
+      "Bash(gh:*)"
     ]
   },
   "enableAllProjectMcpServers": true,

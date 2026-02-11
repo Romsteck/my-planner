@@ -1,0 +1,52 @@
+{
+  "mcpServers": {
+    "dataverse": {
+      "args": [
+        "mcp"
+      ],
+      "autoApprove": [
+        "list_tables",
+        "describe_table",
+        "create_table",
+        "add_column",
+        "remove_column",
+        "drop_table",
+        "query_data",
+        "insert_data",
+        "update_data",
+        "delete_data",
+        "get_schema",
+        "get_db_info",
+        "create_relation",
+        "count_rows",
+        "list_other_apps_schemas"
+      ],
+      "command": "/usr/local/bin/hr-agent"
+    },
+    "deploy": {
+      "args": [
+        "mcp-deploy"
+      ],
+      "autoApprove": [
+        "deploy",
+        "prod_status",
+        "prod_logs",
+        "prod_exec",
+        "prod_push"
+      ],
+      "command": "/usr/local/bin/hr-agent"
+    },
+    "store": {
+      "args": [
+        "mcp-store"
+      ],
+      "autoApprove": [
+        "list_store_apps",
+        "get_app_info",
+        "check_updates",
+        "publish_release"
+      ],
+      "command": "/usr/local/bin/hr-agent"
+    }
+  }
+}

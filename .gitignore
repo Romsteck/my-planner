@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+/backend/target/
+/frontend/dist/
+/frontend/dist-ssr/
+
+# Expo / React Native
+/mobile/.expo/
+/mobile/dist/
+/mobile/web-build/
+/mobile/expo-env.d.ts
+/mobile/ios/
+/mobile/android/
+/mobile/.metro-health-check*
+/mobile/.kotlin/
+
+# Dataverse
+.dataverse/
+
+# Environment files
+.env
+.env*.local
+*.local
+
+# Native / signing
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# Debug logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# TypeScript
+*.tsbuildinfo

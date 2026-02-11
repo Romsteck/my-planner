@@ -63,7 +63,9 @@
       "Bash(git push:*)",
       "Bash(gh auth:*)",
       "Bash(tee:*)",
-      "Bash(gh:*)"
+      "Bash(gh:*)",
+      "Bash(chmod:*)",
+      "Bash(./gradlew assembleRelease:*)"
     ]
   },
   "enableAllProjectMcpServers": true,
